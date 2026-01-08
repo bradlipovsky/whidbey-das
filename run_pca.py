@@ -56,15 +56,15 @@ def main():
 #                  k_bandstop = [[-1, 1],[-1,-0.02],[0.02,1]] )
 
 # All mode 9 data / Sch only
-    filename = 'svd.pickle'
-    svd_analysis(record_length=10,
-                 fs = 4, # Let's look at Scholte waves
-                 dt = 10,
-                 N=24*6*65,
-                 start_time = datetime.datetime(2022, 11, 16, 0, 0, 0), # day we switched to mode 9
-                 f_bandstop = [[-0.2,0.2]],
-                 k_bandstop = [[-1, 1]] )
-    
+#     filename = 'svd.pickle'
+#     svd_analysis(record_length=10,
+#                  fs = 4, # Let's look at Scholte waves
+#                  dt = 10,
+#                  N=24*6*65,
+#                  start_time = datetime.datetime(2022, 11, 16, 0, 0, 0), # day we switched to mode 9
+#                  f_bandstop = [[-0.2,0.2]],
+#                  k_bandstop = [[-1, 1]] )
+ 
     '''
     Load the result and make plots
     '''

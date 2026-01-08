@@ -264,7 +264,7 @@ def fk_analysis(t0,
                                          t0,
                                          datastore,
                                          number_of_files=record_length,
-                                         verbose=True)
+                                         verbose=verbose)
     except:
         print("Failed to load data for specified time range")
         return [np.nan], [np.nan], [np.nan]
